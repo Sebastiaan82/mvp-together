@@ -1,0 +1,10 @@
+{
+  "dueDate": "2026-12-23",
+  "id": "01a29dcf-c75d-7f0d-b609-4be86b2ac7c9",
+  "kind": "task",
+  "lifecycle": "open",
+  "ownerId": "01a29dc3-a9aa-7f53-a34f-9936e3fd0dc4",
+  "parentId": "01a29dc3-a9aa-73dd-96e2-4ad390973d2c",
+  "schemaVersion": 1,
+  "title": "denken"
+}

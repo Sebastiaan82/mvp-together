@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "workspaceId": "01a29dc3-a9aa-7543-a81c-6695803b7217",
+  "actorId": "01a29dc3-a9aa-7f53-a34f-9936e3fd0dc4",
+  "commandId": "d6ea0681-1484-4547-9faf-20ecec0405bf",
+  "expectedRevision": "02f3d138120c24d18cb3ba3ff2157a40d2bac0ef",
+  "payloadDigest": "6d06a4beec05f46505eeb67f799f9faf5539a24003d14c0979281f917353bfe1",
+  "resultId": "01a29dcf-c75d-7f0d-b609-4be86b2ac7c9"
+}
