@@ -6,10 +6,5 @@
   "ownerId": "01a29dc3-a9aa-7f53-a34f-9936e3fd0dc4",
   "parentId": "01a29dc3-a9aa-73dd-96e2-4ad390973d2c",
   "schemaVersion": 1,
-  "source": {
-    "id": "01a29dd6-2c13-7514-bf6e-07499f0f89eb",
-    "path": "docs/launch-plan.md",
-    "revision": "f02a0f4fff5a34b59d3c473a5744831fc8591deb"
-  },
   "title": "lunchen"
 }
